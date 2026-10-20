@@ -55,6 +55,24 @@
   /* Le influenze hanno il piano della deriva, tranne dove un tema le mette a croce. */
   --piano-influenze:var(--piano-deriva);
 
+  /* L'INCHIOSTRO SOPRA UN PIANO SCURO. Un tema può volere un piano abbastanza
+     scuro da chiedere segni CHIARI — il meriggio nuovo mette i due quadranti in
+     carta da zucchero e ci disegna sopra in bianco — e allora i toni della
+     carta là sopra non servono: ne serve una seconda scala, che parte dal
+     bianco invece che dall'inchiostro. Qui valgono quelli di sempre, quindi per
+     dieci temi su undici questa famiglia non fa niente; il tema che la usa la
+     riscrive, e il piano che la vuole se la tira addosso con una riga sola
+     (vedi `.vano.cerchio` in meriggio). Il canvas fa lo stesso: `tinta()`
+     scambia i nomi mentre disegna sopra un piano scuro. */
+  --su-piano:var(--inchiostro);
+  --su-piano-2:var(--inchiostro-2);
+  --su-piano-grigio:var(--grigio);
+  --su-piano-muto:var(--muto);
+  --su-piano-filo:var(--filo);
+  --su-piano-spento:var(--spento);
+  --su-piano-filo-2:var(--filo-2);
+  --su-piano-ambra:var(--ambra);
+
   --sans:"Helvetica Neue",-apple-system,system-ui,"Segoe UI",Roboto,Arial,sans-serif;
   --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;
 
@@ -195,23 +213,32 @@
    ed è il fondo delle tendine che stanno sulla carta. */
 :root[data-tema="meriggio"]{
   color-scheme:light;
-  --carta:#efe9c8;
-  --vetro:#f6f1da;
-  --inchiostro:#31261c;
-  --inchiostro-2:#4b3c2f;
-  --grigio:#5a5445;
-  --muto:#77715f;
-  --filo:#89836f;
-  --spento:#9b957f;
-  --filo-2:#a7a28a;
+  --carta:#f7f6f3;
+  --vetro:#eeedeb;
+  --inchiostro:#1c2a32;
+  --inchiostro-2:#37434a;
+  --grigio:#4d585e;
+  --muto:#6c7479;
+  --filo:#7f878a;
+  --spento:#93999b;
+  --filo-2:#a0a5a7;
   --su-ambra:var(--carta);
-  --piano-gocce:#d3bdab;
-  --piano-tessuti:#e9c791;
-  --piano-effetti:#b8d0b7;
-  --piano-banco:#afc5c8;
-  --piano-deriva:var(--piano-tessuti);
-  --piano-influenze:var(--piano-gocce);
-  --retino:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='7' height='7'%3E%3Ccircle cx='3.5' cy='3.5' r='1.05' fill='%23ccc7aa'/%3E%3C/svg%3E");
+  --piano-gocce:#44687c;
+  --piano-tessuti:#466e7c;
+  --piano-effetti:#afc7d8;
+  --piano-banco:#afc8d2;
+  --piano-deriva:var(--piano-banco);
+  --piano-influenze:var(--piano-effetti);
+  --retino:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='7' height='7'%3E%3Ccircle cx='3.5' cy='3.5' r='1.05' fill='%23d1d3d2'/%3E%3C/svg%3E");
+  --ambra:#d4567f;   /* da colori.md */
+  --su-piano:#ffffff;   /* da colori.md */
+  --su-piano-2:#dfe6e8;   /* da colori.md */
+  --su-piano-grigio:#bcc9cf;   /* da colori.md */
+  --su-piano-muto:#a1b4bc;   /* da colori.md */
+  --su-piano-filo:#8ba3ac;   /* da colori.md */
+  --su-piano-spento:#7c97a2;   /* da colori.md */
+  --su-piano-filo-2:#718f9a;   /* da colori.md */
+  --su-piano-ambra:#ea9cb0;   /* da colori.md */
 }
 
 /* ---------------------------------------------------------------------- alba
@@ -847,6 +874,17 @@ input[type=range]:focus-visible{outline:1px solid var(--ambra);outline-offset:3p
 .manopola.spenta .fl,.manopola.spenta .vl{color:var(--muto)}
 .manopola.spenta .quadro input{cursor:default}
 .manopola .vl{font-size:8.5px}
+/* LE DUE SCRITTE SOTTO UN QUADRANTE STANNO SUL SUO PIANO, e un piano può essere
+   scuro: nel meriggio nuovo i due cerchi sono carta da zucchero e tutto quello
+   che ci sta sopra è chiaro. Si cambiano le tre regole che colorano quel testo e
+   non i token, perché ridefinire `--grigio` dentro il piano con un valore che
+   negli altri dieci temi è `var(--grigio)` sarebbe un anello: il browser lo
+   scopre e butta via tutti e due. Dove la famiglia `--su-piano-*` vale quella
+   di sempre — dieci temi su undici — queste righe non cambiano niente. */
+.vano.cerchio .fl{color:var(--su-piano-grigio)}
+.vano.cerchio .vl{color:var(--su-piano-ambra)}
+.vano.cerchio .manopola.spenta .fl,
+.vano.cerchio .manopola.spenta .vl{color:var(--su-piano-muto)}
 
 /* --------------------------------------------------------------- le otto linee
    Quattro righe per classe: il numero, la durata del giro, il silenzio e una

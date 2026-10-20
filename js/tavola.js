@@ -32,7 +32,12 @@
 /* ------------------------------------------------------------------ la palette */
 const TINTE = {};
 const NOMI_TINTE = ["carta", "vetro", "inchiostro", "inchiostro-2", "grigio", "muto",
-                    "filo", "filo-2", "spento", "ambra"];
+                    "filo", "filo-2", "spento", "ambra",
+                    /* la seconda scala, quella che parte dal bianco: serve dove un
+                       piano è scuro abbastanza da chiedere segni chiari */
+                    "su-piano", "su-piano-2", "su-piano-grigio", "su-piano-muto",
+                    "su-piano-filo", "su-piano-spento", "su-piano-filo-2",
+                    "su-piano-ambra"];
 let CARATTERE_MONO = "monospace";
 let CARATTERE_SANS = "sans-serif";
 
@@ -53,7 +58,21 @@ function leggiTinte() {
   CARATTERE_SANS = s.getPropertyValue("--sans").trim() || "sans-serif";
 }
 
+/* SOPRA UN PIANO SCURO SI DISEGNA CON L'ALTRA SCALA, e il disegno non deve
+   saperlo chiamandola per nome: `suPiano(vero)` alza una bandiera e `tinta()`
+   scambia i nomi da sé, così le cinquanta chiamate restano quelle che sono.
+   Dove la famiglia `--su-piano-*` vale quella di sempre — dieci temi su undici
+   — lo scambio restituisce lo stesso colore e non si vede niente. */
+const ALTRA_SCALA = {
+  "inchiostro": "su-piano", "inchiostro-2": "su-piano-2", "grigio": "su-piano-grigio",
+  "muto": "su-piano-muto", "filo": "su-piano-filo", "spento": "su-piano-spento",
+  "filo-2": "su-piano-filo-2", "ambra": "su-piano-ambra",
+};
+let SOPRA_UN_PIANO = false;
+function suPiano(v) { SOPRA_UN_PIANO = v; }
+
 function tinta(k, a) {
+  if (SOPRA_UN_PIANO && ALTRA_SCALA[k]) k = ALTRA_SCALA[k];
   const c = TINTE[k] || [0, 0, 0];
   return a === undefined || a >= 1
     ? "rgb(" + c[0] + "," + c[1] + "," + c[2] + ")"
@@ -1346,6 +1365,11 @@ function disegna() {
   // La scorta si azzera PRIMA del quadrante e si legge DOPO: vive un
   // fotogramma, come tutto quello che il disegno sa.
   quanteCalde = 0;
+  // I DUE CERCHI E LE LORO QUATTRO MANOPOLE STANNO SU UN PIANO che un tema può
+  // volere scuro (vedi il meriggio): da qui a `suPiano(false)` si disegna con la
+  // scala che parte dal bianco. Gli inserti, il banco, la deriva e le influenze
+  // restano fuori perché i loro piani sono chiari, e il paesaggio non ha piano.
+  suPiano(true);
   quadrante(quadro("gocce"), CORONA_GOCCE, frasi,
             (cx, cy, R, r, L, t) => anelloFrase(cx, cy, R, r, L, t, frasiOn), ora,
             (cx, cy, R) => {
@@ -1371,6 +1395,7 @@ function disegna() {
   manopola(manopolaDi("calore"),    G.calore / 100,    effG.calore / 100);
   manopola(manopolaDi("tregistro"), G.tRegistro / 100, effGT.registro / 100);
   manopola(manopolaDi("passo"),     G.tPasso / 100,    effGT.passo / 100);
+  suPiano(false);
   // La sosta del paesaggio non ha un efficace: fra la mano e il velo non c'è
   // nessuna deriva, quindi graduazioni e quadrato dicono lo stesso numero. Fuori
   // dal random si spegne, come la manopola che la comanda.

@@ -585,46 +585,66 @@ sotto il quadrato di una manopola si riempie del colore del suo piano. I NOVE TE
 COLORI SI SCELGONO SOLO A MANO: `prefers-color-scheme` sa dire chiaro o scuro,
 e `tema.js` continua a chiedere solo quello.
 
-**MERIGGIO È IL ROVESCIO DEL CREPUSCOLO: un tema CHIARO che colora i piani.**
-Viene da una palette a cinque fasce — petrolio, bruno, ruggine, senape, crema — e
-ne prende anche le proporzioni: la fascia più larga è la crema, e la crema è la
-CARTA (`#efe9c8`). Il BRUNO è l'inchiostro, scurito a L* 16 tenendo la tinta
-(`#31261c`): al valore della palette la serigrafia sui piani scendeva a 6, e il
-bruno vero (`#4b3c2f`) resta come inchiostro tenue. LA RUGGINE È GIÀ L'AMBRA —
-ΔE 3,7 — quindi l'accento non cambia, e stavolta la regola non ha dovuto
-scegliere niente.
+**MERIGGIO È CARTA BIANCA E DUE QUADRANTI DI CARTA DA ZUCCHERO.** È stato
+riscritto da capo: prima era il rovescio del crepuscolo — un tema chiaro con i
+piani colorati per funzione, crema e senape e bruno — e oggi è un foglio bianco
+su cui i due cerchi sono due isole scure, con sopra il disegno in BIANCO e un
+accento ROSA al posto dell'ambra. È l'unico tema che rovescia l'inchiostro
+dentro un piano, e per farlo ha portato nel progetto due cose nuove che valgono
+per tutti (vedi più sotto, la seconda scala e l'accento per tema).
 
-I piani sono le tinte della palette portate IN LCh a L* 78–82, TENENDO LA TINTA,
-e non mescolate alla crema in luce lineare: mescolato, il petrolio diventava un
-grigio verde con croma 12 e non si riconosceva più. GOCCE bruno `#d3bdab`, TESSUTI
-senape `#e9c791`, EFFETTI salvia `#b8d0b7`, BANCO un petrolio spento `#afc5c8`.
+LA CARTA È BIANCA (`#f7f6f3`), e con la grana arriva a schermo come
+`rgb(244,243,241)`. L'inchiostro è un blu quasi nero a L* 16 (`#1c2a32`): 13,3
+sulla carta a schermo.
 
-**IN MERIGGIO I QUATTRO PIANI GRANDI STANNO A CROCE.** La deriva, sotto le gocce,
-prende la senape dei tessuti; le influenze, sotto i tessuti, il bruno delle gocce.
-È una SIMMETRIA RISPETTO AL CENTRO della tavola — omotetica, con il banco e il
-paesaggio in mezzo — invece di due colonne di un colore ciascuna, e non tocca
-l'impaginazione, che resta a specchio sull'asse verticale. Per questo le influenze
-hanno un token loro, `--piano-influenze`, che in chiaro, scuro e crepuscolo vale
-`var(--piano-deriva)`; in meriggio, e nei temi venuti dopo, `--piano-deriva` vale `var(--piano-tessuti)` e
-`--piano-influenze` vale `var(--piano-gocce)`. Riferimenti e non numeri copiati:
-chi ritocca un colore lo ritocca nei suoi due piani.
+I DUE QUADRANTI SONO CARTA DA ZUCCHERO, gocce `#44687c` e tessuti `#466e7c`, a
+L* 42 e 44. Non più chiari, e il numero dice perché: il bianco su un piano deve
+leggersi, e la carta da zucchero «vera» — quella da L* 72÷79 — col bianco sta a
+1,7÷2,1, cioè non si legge affatto. A L* 42 il bianco sta a **5,97** misurati a
+schermo. Più scuro ancora si arriverebbe agli otto che hanno i temi scuri, ma a
+quel punto non è più carta da zucchero: quel mezzo gradino è il prezzo del nome.
 
-IL BRUNO DELLE GOCCE È IL TERZO TENTATIVO — il petrolio chiaro `#9dcccf` e poi il
-rosa tenue `#e2c1ca` non convincevano. Sta a L* 78, quanto il piano più scuro,
-quindi la taratura dei toni non si muove: sul cerchio delle gocce l'inchiostro sta
-a 8,2 e l'ambra a 2,43; sulla deriva in senape l'ambra sale a 2,72. Il salvia degli effetti non
-sta più a metà fra i colori delle due classi: resta per quello che dice, il piano
-che viene DOPO il suono.
+GLI ALTRI QUATTRO PIANI RESTANO CHIARI, carta da zucchero vera a L* 79÷80 —
+effetti `#afc7d8`, banco `#afc8d2` — con l'inchiostro di sempre: 8,4 sul piano
+più scuro, dentro i 8,2÷9,2 della ricetta chiara. LA CROCE NON SI PUÒ PIÙ FARE
+con i colori dei quadranti, perché sono scuri: deriva prende il banco e
+influenze gli effetti, i due chiari scambiati, che è quello che resta della
+simmetria rispetto al centro.
 
-PIÙ SCURI NON SI PUÒ: l'ambra sui piani sta a 2,4–2,7, come nel crepuscolo, e ogni
-L* tolto ai piani lo toglie a lei.
+LA SCALA DELLA CARTA è tarata sul piano chiaro più scuro, come vuole la ricetta
+chiara: etichette 4,2 · muto 2,7 · filo 2,1 · spento 1,65 · filo-2 1,42 su
+`#afc7d8`, che sulla carta bianca diventano 6,8 · 4,4 · 3,4 · 2,7 · 2,3. Sulla
+carta vengono più forti che altrove, ed è il carattere che meriggio aveva già:
+una stampa, non un foglio velato.
 
-I TONI SONO TARATI CONTRO IL PIANO PIÙ SCURO, sulla retta fra inchiostro e carta:
-serigrafia 8,2–9,2, etichette 4,2–4,7, muto 2,7–3,0, filo 2,1–2,35, spento
-1,65–1,86, filo-2 1,42–1,59. Sulla crema vengono più forti che nel chiaro — i fili a
-3,1 invece di 1,45 — ed è il carattere del tema: una stampa, non un foglio velato.
-Il vetro sta oltre la carta a 1,08 (`#f6f1da`), ed è il fondo delle tendine che
-stanno sulla carta.
+**LA SECONDA SCALA: `--su-piano-*`.** Dentro un piano scuro i toni della carta
+non servono — servono quelli che partono dal BIANCO. Otto token in `:root`
+(`--su-piano`, `-2`, `-grigio`, `-muto`, `-filo`, `-spento`, `-filo-2`,
+`-ambra`) che valgono quelli di sempre, quindi in dieci temi su undici non fanno
+niente; meriggio li riscrive con la scala bianca, tarata sul più chiaro dei due
+quadranti: 5,55 · 4,40 · 3,28 · 2,58 · 2,10 · 1,80 · 1,61, cioè i rapporti
+minimi della ricetta scura, compressi quanto il piano permette.
+
+CHI LA USA SE LA TIRA ADDOSSO IN DUE POSTI, e nessuno dei due è un token
+riscritto dentro il piano: ridefinire `--grigio` come `var(--su-piano-grigio)`
+quando quel token vale `var(--grigio)` è un ANELLO, e il browser butta via tutti
+e due. Nel CSS sono tre regole che colorano le due scritte sotto il quadrante
+(`.vano.cerchio .fl`, `.vl`, e la coppia spenta). Nel canvas è una bandiera:
+`suPiano(true)` prima dei due cerchi e delle loro quattro manopole,
+`suPiano(false)` dopo, e `tinta()` scambia i nomi da sé — le cinquanta chiamate
+restano quelle che sono. Inserti, banco, deriva e influenze stanno fuori perché
+i loro piani sono chiari, e il paesaggio non ha piano.
+
+**L'ACCENTO PUÒ CAMBIARE COL TEMA, e meriggio è il primo che lo fa.** La regola
+diceva che l'ambra non cambia mai, perché un accento che cambia tinta smette di
+essere una cosa sola; qui il rosa `#d4567f` prende il suo posto e sta a **3,49**
+sulla carta a schermo, cioè esattamente dove stava l'ambra (3,54). La regola
+vale ancora DENTRO un tema — l'accento resta uno solo, e dice sempre «adesso» —
+ma non più fra i temi. Sui quadranti scuri il rosa si schiarisce a `#ea9cb0`
+(2,81 sul piano, dove l'ambra sugli altri piani sta fra 2,3 e 3,2): è
+`--su-piano-ambra`, cioè la stessa famiglia, e vale solo per i segni che il
+canvas disegna là sopra. Le targhette restano del rosa pieno, con le cifre in
+carta: 3,57 fra le due.
 
 **ALBA, PRIMAVERA, AUTUNNO E INVERNO VENGONO DA QUATTRO CROCI DI COLORI**, una
 palette di quattro tinte ciascuna, e seguono le due ricette che c'erano già: le
@@ -652,8 +672,8 @@ sulla carta. LA RICETTA SCURA: carta a L* 9–10, inchiostro a L* 93–94, piani
 23–28, e i toni rifanno sul piano PIÙ CHIARO i rapporti minimi misurati nel
 primo crepuscolo — inchiostro tenue 5,84, etichette 4,40, muto 3,29, filo 2,58, spento
 2,16, filo-2 1,95 — con retino e vetro ai suoi 1,47 e 1,24 sulla carta. In tutti e
-quattro deriva e influenze stanno A CROCE come in meriggio, e l'ambra non cambia:
-sui piani sta fra 2,3 e 3,2.
+quattro deriva e influenze stanno A CROCE — come faceva meriggio prima di
+diventare carta bianca — e l'ambra non cambia: sui piani sta fra 2,3 e 3,2.
 
 UN ARANCIO NON PUÒ ESSERE UN PIANO: sotto l'ambra sarebbe la stessa tinta alla
 stessa luce, e i valori non si troverebbero più. In autunno è scurito fino al
@@ -687,11 +707,17 @@ nella pioggia. Fondo e inchiostro di novembre sono quasi quelli dello scuro — 
 ricetta scura dà sempre una carta quasi nera e una crema — e i due temi si
 distinguono per i piani, che nello scuro non ci sono.
 
-**L'ambra non cambia col tema**, ed è il punto: l'accento dice ADESSO, e un
-accento che cambiasse tinta smetterebbe di essere una cosa sola. Sul fondo scuro
-il suo contrasto scende da 3,54 a 2,72, ma è l'unica cosa colorata di tutta la
-tavola e su una pagina di soli grigi un arancio non ha bisogno di luminanza per
-farsi vedere.
+**L'ambra non cambia dentro un tema, e in dieci temi su undici non cambia
+affatto**: l'accento dice ADESSO, e un accento che cambiasse tinta mentre si
+guarda smetterebbe di essere una cosa sola. Sul fondo scuro il suo contrasto
+scende da 3,54 a 2,72, ma è l'unica cosa colorata di tutta la tavola e su una
+pagina di soli grigi un arancio non ha bisogno di luminanza per farsi vedere.
+
+L'ECCEZIONE È MERIGGIO, che l'accento se lo porta rosa. Non rompe la regola come
+era scritta — dentro il tema l'accento resta uno solo — ma la restringe: era
+«uno per l'app», adesso è «uno per tema». Chi ne cambia un altro rifaccia il
+numero che conta, cioè il contrasto sulla carta a schermo: l'ambra sta a 3,54 e
+il rosa di meriggio a 3,49, e quello è il posto in cui un valore deve stare.
 
 **Il tema sta in `tema.js`, che è un file suo perché lo usano DUE PAGINE**: lo
 strumento e la guida. È lo stesso mestiere — scrivere un attributo sulla radice

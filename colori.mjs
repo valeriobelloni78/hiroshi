@@ -48,6 +48,12 @@ const NOMI = {
   "--retino": "grana della carta",
   "--piano-gocce": "gocce", "--piano-tessuti": "tessuti", "--piano-effetti": "effetti",
   "--piano-banco": "banco", "--piano-deriva": "deriva", "--piano-influenze": "influenze",
+  /* la seconda scala, quella che parte dal bianco: serve dove un tema fa un
+     piano scuro e ci disegna sopra chiaro (oggi solo meriggio) */
+  "--su-piano": "inchiostro sul piano", "--su-piano-2": "inchiostro tenue sul piano",
+  "--su-piano-grigio": "etichette sul piano", "--su-piano-muto": "muto sul piano",
+  "--su-piano-filo": "filo sul piano", "--su-piano-spento": "spento sul piano",
+  "--su-piano-filo-2": "filo tenue sul piano", "--su-piano-ambra": "accento sul piano",
 };
 
 /* L'ordine in cui i temi compaiono nel file: quello della tendina, che è quello

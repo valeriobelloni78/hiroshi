@@ -96,26 +96,43 @@ strumento cambia i valori, non riscrive i blocchi.
 
 | pannello | token | colore |
 |---|---|---|
-| gocce | --piano-gocce | #d3bdab |
-| tessuti | --piano-tessuti | #e9c791 |
-| effetti | --piano-effetti | #b8d0b7 |
-| banco | --piano-banco | #afc5c8 |
-| deriva | --piano-deriva | var(--piano-tessuti) |
-| influenze | --piano-influenze | var(--piano-gocce) |
+| gocce | --piano-gocce | #44687c |
+| tessuti | --piano-tessuti | #466e7c |
+| effetti | --piano-effetti | #afc7d8 |
+| banco | --piano-banco | #afc8d2 |
+| deriva | --piano-deriva | var(--piano-banco) |
+| influenze | --piano-influenze | var(--piano-effetti) |
 
 | tono | token | colore |
 |---|---|---|
-| carta | --carta | #efe9c8 |
-| vetro | --vetro | #f6f1da |
-| inchiostro | --inchiostro | #31261c |
-| inchiostro tenue | --inchiostro-2 | #4b3c2f |
-| etichette | --grigio | #5a5445 |
-| muto | --muto | #77715f |
-| filo | --filo | #89836f |
-| spento | --spento | #9b957f |
-| filo tenue | --filo-2 | #a7a28a |
-| cifre sull'ambra | --su-ambra | var(--carta) |
-| grana della carta | --retino | #ccc7aa |
+| carta | --carta | #f7f6f3 |
+| vetro | --vetro | #eeedeb |
+| inchiostro | --inchiostro | #1c2a32 |
+| inchiostro tenue | --inchiostro-2 | #37434a |
+| etichette | --grigio | #4d585e |
+| muto | --muto | #6c7479 |
+| filo | --filo | #7f878a |
+| spento | --spento | #93999b |
+| filo tenue | --filo-2 | #a0a5a7 |
+| accento | --ambra | #d4567f |
+| cifre sull'accento | --su-ambra | var(--carta) |
+| grana della carta | --retino | #d1d3d2 |
+
+I due quadranti sono scuri e ci si disegna sopra in bianco: questa è la seconda
+scala, quella che parte dal bianco invece che dall'inchiostro. Vale solo dentro
+i piani dei due cerchi — negli altri dieci temi questi token valgono quelli di
+sempre e non si vedono.
+
+| tono sul piano scuro | token | colore |
+|---|---|---|
+| inchiostro | --su-piano | #ffffff |
+| inchiostro tenue | --su-piano-2 | #dfe6e8 |
+| etichette | --su-piano-grigio | #bcc9cf |
+| muto | --su-piano-muto | #a1b4bc |
+| filo | --su-piano-filo | #8ba3ac |
+| spento | --su-piano-spento | #7c97a2 |
+| filo tenue | --su-piano-filo-2 | #718f9a |
+| accento | --su-piano-ambra | #ea9cb0 |
 
 ## crepuscolo
 
