@@ -1360,18 +1360,22 @@ l'altro — o il tasto cambierebbe peso. PREMUTO NON CAMBIA FONDO: lo dicono il
 segno e la parola, come su qualunque trasporto, e `aria-pressed` lo dice a chi
 la pagina la ascolta.
 
-**`--avvio` È L'UNICA TINTA PIENA CHE CAMBIA COL TEMA, e non è l'ambra.**
-L'accento dice «adesso» e «il valore»; un tasto fermo dal caricamento non è né
-l'una né l'altra cosa, e nella testata l'ambra ha già le due «d» del marchio e
-il punto che pulsa — due arancioni a dieci centimetri si leggerebbero come la
-stessa cosa. È un OCRA preso dalla famiglia di ciascuno degli undici temi — in
-crepuscolo è proprio l'ocra della sua palette, `#d8b47f` — con sopra
-`--su-avvio`, che è il tono più scuro del tema: l'inchiostro nei temi chiari, la
-carta in quelli scuri. Sta in `colori.md` come ogni altra tinta, quindi si
-cambia lì e si lancia `node colori.mjs`. Misurato: la parola fra 5,8 e 8,8 di
-contrasto sul suo ocra, e l'ocra fra 1,97 e 2,20 sulla carta nei temi chiari,
-fra 6,0 e 8,8 in quelli scuri — si stacca dal foglio senza gridare più forte di
-quello che il foglio dice. Chi aggiunge un tema rifaccia i due numeri.
+**IL FONDO DELL'AVVIO È UN OCRA SOLO PER TUTTI E UNDICI I TEMI, e non è
+l'ambra.** L'accento dice «adesso» e «il valore»; un tasto fermo dal caricamento
+non è né l'una né l'altra cosa, e nella testata l'ambra ha già le due «d» del
+marchio e il punto che pulsa — due arancioni a dieci centimetri si leggerebbero
+come la stessa cosa. `--avvio` è `#c99a4e`, scritto in `:root` una volta sola:
+gli altri dieci temi lo ereditano, come ereditano l'ambra, e in `colori.md` la
+riga sta nella tabella del tema chiaro e basta. Quello che cambia col tema è
+`--su-avvio`, la parola sopra, che è il tono più scuro di quel tema:
+l'inchiostro nei chiari, la carta negli scuri.
+
+LA LUCE DELL'OCRA REGGE TUTTE E DUE LE CARTE, ed è il numero da rifare se lo si
+cambia: a L* 66,6 sta a 2,06 di contrasto sulla carta chiara e a 6,86 su quella
+scura, con la parola sopra fra 5,76 e 6,86 in tutti e undici. Più chiaro sparisce
+di giorno — l'ocra di crepuscolo, `#d8b47f`, sulla carta chiara fa 1,45, meno di
+un piano di vetro — e più scuro si avvicina all'ambra. Si cambia in `colori.md` e
+si lancia `node colori.mjs`, come ogni altra tinta.
 
 **IL VALORE VIVO STA IN UNA TARGHETTA D'AMBRA A FONDO PIENO**, con le cifre chiare:
 anche questo viene dal mockup «Hiroshi · console». Vivo vuol dire che cambia DA

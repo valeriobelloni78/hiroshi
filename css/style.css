@@ -170,7 +170,6 @@
   --vetro:#2d2e28;
   --spento:#373733;
   --retino:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='7' height='7'%3E%3Ccircle cx='3.5' cy='3.5' r='1.05' fill='%23393936'/%3E%3C/svg%3E");
-  --avvio:#c99a4e;   /* da colori.md */
   --su-avvio:var(--carta);   /* da colori.md */
 }
 
@@ -210,7 +209,6 @@
   --piano-banco:#263a3c;
   --piano-deriva:#632330;
   --retino:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='7' height='7'%3E%3Ccircle cx='3.5' cy='3.5' r='1.05' fill='%233f3732'/%3E%3C/svg%3E");
-  --avvio:#d8b47f;   /* da colori.md */
   --su-avvio:var(--carta);   /* da colori.md */
 }
 
@@ -266,7 +264,6 @@
   --su-piano-spento:#7c97a2;   /* da colori.md */
   --su-piano-filo-2:#718f9a;   /* da colori.md */
   --su-piano-ambra:#ea9cb0;   /* da colori.md */
-  --avvio:#cfa05c;   /* da colori.md */
   --su-avvio:var(--inchiostro);   /* da colori.md */
 }
 
@@ -296,7 +293,6 @@
   --piano-deriva:var(--piano-tessuti);
   --piano-influenze:var(--piano-gocce);
   --retino:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='7' height='7'%3E%3Ccircle cx='3.5' cy='3.5' r='1.05' fill='%23c4cac3'/%3E%3C/svg%3E");
-  --avvio:#c89a55;   /* da colori.md */
   --su-avvio:var(--inchiostro);   /* da colori.md */
 }
 
@@ -325,7 +321,6 @@
   --piano-deriva:var(--piano-tessuti);
   --piano-influenze:var(--piano-gocce);
   --retino:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='7' height='7'%3E%3Ccircle cx='3.5' cy='3.5' r='1.05' fill='%23d7c6c8'/%3E%3C/svg%3E");
-  --avvio:#cfa553;   /* da colori.md */
   --su-avvio:var(--inchiostro);   /* da colori.md */
 }
 
@@ -356,7 +351,6 @@
   --piano-deriva:var(--piano-tessuti);
   --piano-influenze:var(--piano-gocce);
   --retino:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='7' height='7'%3E%3Ccircle cx='3.5' cy='3.5' r='1.05' fill='%233e3734'/%3E%3C/svg%3E");
-  --avvio:#c98d45;   /* da colori.md */
   --su-avvio:var(--carta);   /* da colori.md */
 }
 
@@ -385,7 +379,6 @@
   --piano-deriva:var(--piano-tessuti);
   --piano-influenze:var(--piano-gocce);
   --retino:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='7' height='7'%3E%3Ccircle cx='3.5' cy='3.5' r='1.05' fill='%23323837'/%3E%3C/svg%3E");
-  --avvio:#c9a567;   /* da colori.md */
   --su-avvio:var(--carta);   /* da colori.md */
 }
 
@@ -415,7 +408,6 @@
   --piano-deriva:var(--piano-tessuti);
   --piano-influenze:var(--piano-gocce);
   --retino:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='7' height='7'%3E%3Ccircle cx='3.5' cy='3.5' r='1.05' fill='%23d4c9b8'/%3E%3C/svg%3E");
-  --avvio:#cb9d52;   /* da colori.md */
   --su-avvio:var(--inchiostro);   /* da colori.md */
 }
 
@@ -445,7 +437,6 @@
   --piano-deriva:var(--piano-tessuti);
   --piano-influenze:var(--piano-gocce);
   --retino:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='7' height='7'%3E%3Ccircle cx='3.5' cy='3.5' r='1.05' fill='%23ccc8bc'/%3E%3C/svg%3E");
-  --avvio:#d09c57;   /* da colori.md */
   --su-avvio:var(--inchiostro);   /* da colori.md */
 }
 
@@ -476,7 +467,6 @@
   --piano-deriva:var(--piano-tessuti);
   --piano-influenze:var(--piano-gocce);
   --retino:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='7' height='7'%3E%3Ccircle cx='3.5' cy='3.5' r='1.05' fill='%233b3834'/%3E%3C/svg%3E");
-  --avvio:#c59a5e;   /* da colori.md */
   --su-avvio:var(--carta);   /* da colori.md */
 }
 
@@ -1353,16 +1343,23 @@ input[type=range].verticale::-moz-range-thumb{width:9px;height:7px}
    i piani, e uno pseudo-elemento che SPORGE invece di un padding, così il
    pulsante resta grande quanto la sua parola e la testata non si sposta.
 
-   IL FONDO NON È L'AMBRA, ED È L'UNICA TINTA PIENA CHE CAMBIA COL TEMA.
+   IL FONDO NON È L'AMBRA, ED È L'UNICO OCRA DI TUTTI E UNDICI I TEMI.
    L'accento dice «adesso» e «il valore», e un tasto che sta lì fermo dal
    caricamento non è nessuna delle due cose; per di più nella testata l'ambra ha
    già le due «d» del marchio e il punto che pulsa, e due arancioni a dieci
-   centimetri si leggerebbero come la stessa cosa. `--avvio` è un ocra preso
-   dalla famiglia di ogni tema — in crepuscolo è l'ocra della sua palette,
-   `#d8b47f` — e sopra ci sta `--su-avvio`, che è il tono più scuro del tema.
-   Misurato: la parola sta fra 5,8 e 8,8 di contrasto sul suo ocra, e l'ocra fra
-   1,97 e 2,20 sulla carta nei temi chiari, fra 6,0 e 8,8 in quelli scuri — cioè
-   si stacca dal foglio senza farsi più forte di quello che il foglio dice.
+   centimetri si leggerebbero come la stessa cosa. `--avvio` è `#c99a4e` e sta
+   scritto in `:root` una volta sola: gli altri dieci temi lo ereditano, come
+   ereditano l'ambra. Un ocra per tema c'è stato per un pomeriggio e non serviva
+   a niente — l'avvio è sempre lo stesso comando, e undici tinte per una cosa
+   sola sono undici occasioni di sbagliarne una. Quello che cambia col tema è la
+   parola sopra, `--su-avvio`, che è il tono più scuro: l'inchiostro nei chiari,
+   la carta negli scuri.
+
+   LA LUCE È SCELTA PER REGGERE TUTTE E DUE LE CARTE. A L* 66,6 l'ocra sta a
+   2,06 di contrasto sulla carta chiara e a 6,86 su quella scura: più chiaro
+   sparirebbe sui temi di giorno — l'ocra di crepuscolo, `#d8b47f`, sulla carta
+   chiara fa 1,45, cioè meno di un piano di vetro — e più scuro si avvicinerebbe
+   all'ambra. La parola sopra sta fra 5,76 e 6,86 in tutti e undici.
 
    PREMUTO NON SI RIEMPIE D'INCHIOSTRO come gli altri: cambiano il segno e la
    parola, che è il modo in cui un tasto di trasporto dice da sempre quello che
