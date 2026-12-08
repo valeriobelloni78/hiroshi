@@ -1672,9 +1672,36 @@ senza `round()` per chi non lo conosce: là il quadrante torna mezzo pixel più
 alto, che è l'unico guasto possibile. Il disegno non se ne accorge, perché il
 raggio è `min(larghezza, altezza)`.
 
+E LE ALTEZZE DI RIGA SI ARROTONDANO COL `round()` ANCH'ESSE, da quando c'è la
+scala dei testi. Scriverle in pixel FISSI terrebbe il ritmo e ignorerebbe il
+fattore — un'interlinea d'otto sotto un carattere di dodici — e scriverle in
+rapporto le riporterebbe fuori griglia: a 1,08 la riga a 1,2 di un carattere da
+7,5 fa 9,72, e le trentaquattro corse tornano su dieci fasi. La forma è
+`line-height:round(Npx * var(--testo),1px)`, con N la misura di prima — base per
+il rapporto che c'era — e sopra la stessa in pixel per chi non conosce
+`round()`, come fa il `padding-bottom` del quadrante. Misurato: una fase sola a
+1, a 1,08 e a 1,2.
+
+E LA CORSA DI UNA LINEA SI ANCORA INVECE DI CENTRARSI. Un cursore è alto SETTE
+pixel, dispari: `align-items:center` lo mette a un pixel e mezzo dal capo di una
+riga alta dieci — quella del numero della linea — e mezzo pixel è esattamente il
+difetto. `align-self:start` con un margine intero lo mette dove un filetto mette
+il suo, che fa la stessa cosa con i suoi cinque, e la parità della riga non
+conta più.
+
 CHI AGGIUNGE UNA RIGA A UNA COLONNA la scriva in pixel interi. Si verifica
 guardando la FASE, non l'aspetto: la frazione di `getBoundingClientRect().top` di
 ogni cursore deve essere la stessa per tutti.
+
+**LA SCALA DEI TESTI È UN NUMERO SOLO**, `--testo` in `:root`, e oggi vale 1,08.
+Ogni `font-size` del foglio è la misura presa sul mockup moltiplicata per quel
+fattore, e `tavola.js` lo legge da lì in `SCALA_TESTO`, dentro `leggiTinte()`,
+perché le scritte disegnate e quelle dei comandi sono la stessa tipografia: due
+scale in due posti divergerebbero al primo ritocco, come sarebbe successo alla
+palette se il canvas non la leggesse dal CSS. A 1 il foglio torna alle misure
+d'origine. Chi lo alza rifaccia la verifica della fase qui sopra e guardi le
+larghezze misurate sull'inchiostro — la tendina dei temi e le tre colonne del
+banco.
 
 **I CINQUE SEGNI DELLE LETTURE VANNO A TREDICI, le parole restano a otto.** È la
 regola dei tasti delle linee applicata qui: a otto pixel «PENDOLO» si legge e il

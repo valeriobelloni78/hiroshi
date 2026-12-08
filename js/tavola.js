@@ -41,6 +41,11 @@ const NOMI_TINTE = ["carta", "vetro", "inchiostro", "inchiostro-2", "grigio", "m
 let CARATTERE_MONO = "monospace";
 let CARATTERE_SANS = "sans-serif";
 
+/* LA SCALA DEI TESTI LA LEGGE ANCHE IL CANVAS, da `--testo` nel CSS: le
+   scritte disegnate e quelle dei comandi sono la stessa tipografia, e due
+   numeri in due posti divergono al primo ritocco. */
+let SCALA_TESTO = 1;
+
 function canaliDi(v) {
   if (v.startsWith("#")) {
     const h = v.length === 4 ? v[1] + v[1] + v[2] + v[2] + v[3] + v[3] : v.slice(1);
@@ -56,6 +61,7 @@ function leggiTinte() {
   for (const k of NOMI_TINTE) TINTE[k] = canaliDi(s.getPropertyValue("--" + k).trim() || "#000");
   CARATTERE_MONO = s.getPropertyValue("--mono").trim() || "monospace";
   CARATTERE_SANS = s.getPropertyValue("--sans").trim() || "sans-serif";
+  SCALA_TESTO = parseFloat(s.getPropertyValue("--testo")) || 1;
 }
 
 /* SOPRA UN PIANO SCURO SI DISEGNA CON L'ALTRA SCALA, e il disegno non deve
@@ -270,7 +276,7 @@ function quadrettoSuGiro(cx, cy, r, giro, lato, colore, strappo) {
 
 function scritta(s, x, y, opz) {
   const o = opz || {};
-  const dim = o.dim || 8;
+  const dim = (o.dim || 8) * SCALA_TESTO;
   T.font = dim + "px " + (o.sans ? CARATTERE_SANS : CARATTERE_MONO);
   if ("letterSpacing" in T) T.letterSpacing = (o.sp === undefined ? 1 : o.sp) + "px";
   T.fillStyle = o.pieno || tinta(o.col || "grigio", o.alfa);
