@@ -1854,6 +1854,24 @@ corsa si muove, in quale unità, e che cosa cambia nel segnale. Una frase
 evocativa dentro una tabella di parametri è una riga che chi cerca un numero
 deve saltare.
 
+**LA GUIDA HA DUE CORPI E NON SETTE.** Il testo corrente sta a 14 px — la
+misura che aveva solo il paragrafo d'apertura — e tutto quello che è un titolo,
+un'etichetta o un nome sta a 12 px: i titoli di sezione col loro numero,
+l'occhiello, i sottotitoli dei gruppi, le intestazioni delle tabelle, i nomi dei
+comandi, le corse e lo schema della catena. Prima erano 14 · 12,5 · 13 · 12 · 10
+· 9 · 8 · 7,5, e otto corpi su una pagina sola non sono una gerarchia: sono otto
+decisioni prese una alla volta. Quello che distingue un livello dall'altro resta
+quello che già lo distingueva — il mono, il maiuscoletto spaziato, il grigio
+delle etichette, l'ambra delle corse — e la dimensione dice una cosa sola: se è
+testo da leggere o un'insegna. LA FIRMA RESTA FUORI, a 10 px, perché non è il
+manuale.
+
+LE DUE COLONNE FISSE DELLE TABELLE SONO MISURATE, non scelte: il nome più lungo
+delle quattro lingue è «Rallentamento» a 129 px e la corsa più lunga
+«−19,0 – −1,5 dB» a 118, più i quattordici di aria della cella — quindi 152 e
+136. Chi cambia il corpo della guida le rifaccia in tutte e quattro le lingue, o
+un nome andrà a toccare la sua corsa.
+
 **I nomi dei comandi non si riscrivono nella guida**: le tabelle li prendono da
 `i18n.js` con la stessa chiave che usano i cursori — `fl.attacco`,
 `par.ritorni`, `timbri.vetro` — perché un manuale che chiama un comando con un
