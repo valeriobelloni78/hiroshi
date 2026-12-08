@@ -258,7 +258,7 @@ sempre e non si vedono.
 | cifre sull'ambra | --su-ambra | var(--inchiostro) |
 | grana della carta | --retino | #3e3734 |
 
-## novembre - default
+## novembre
 
 | pannello | token | colore |
 |---|---|---|
@@ -283,7 +283,7 @@ sempre e non si vedono.
 | cifre sull'ambra | --su-ambra | var(--inchiostro) |
 | grana della carta | --retino | #3b3834 |
 
-## inverno 
+## inverno - default
 
 | pannello | token | colore |
 |---|---|---|
