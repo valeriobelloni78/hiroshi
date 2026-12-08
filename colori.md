@@ -50,6 +50,8 @@ strumento cambia i valori, non riscrive i blocchi.
 | spento | --spento | #d2d1c5 |
 | ambra · accento | --ambra | #c25a2b |
 | cifre sull'ambra | --su-ambra | var(--carta) |
+| avvio | --avvio | #c99a4e |
+| parola sull'avvio | --su-avvio | var(--inchiostro) |
 
 ## scuro
 
@@ -58,6 +60,8 @@ strumento cambia i valori, non riscrive i blocchi.
 | carta | --carta | #20211c |
 | inchiostro | --inchiostro | #e7e7e4 |
 | cifre sull'ambra | --su-ambra | var(--inchiostro) |
+| avvio | --avvio | #c99a4e |
+| parola sull'avvio | --su-avvio | var(--carta) |
 | inchiostro tenue | --inchiostro-2 | #9e9e9b |
 | etichette | --grigio | var(--inchiostro-2) |
 | muto | --muto | #7f7f7b |
@@ -90,6 +94,8 @@ strumento cambia i valori, non riscrive i blocchi.
 | spento | --spento | #939996 |
 | filo tenue | --filo-2 | #9fa5a1 |
 | cifre sull'ambra | --su-ambra | var(--carta) |
+| avvio | --avvio | #c89a55 |
+| parola sull'avvio | --su-avvio | var(--inchiostro) |
 | grana della carta | --retino | #c4cac3 |
 
 ## meriggio
@@ -116,6 +122,8 @@ strumento cambia i valori, non riscrive i blocchi.
 | filo tenue | --filo-2 | #a0a5a7 |
 | accento | --ambra | #d4567f |
 | cifre sull'accento | --su-ambra | var(--carta) |
+| avvio | --avvio | #cfa05c |
+| parola sull'avvio | --su-avvio | var(--inchiostro) |
 | grana della carta | --retino | #d1d3d2 |
 
 I due quadranti sono scuri e ci si disegna sopra in bianco: questa è la seconda
@@ -156,6 +164,8 @@ sempre e non si vedono.
 | spento | --spento | #7e7367 |
 | filo tenue | --filo-2 | #766c61 |
 | cifre sull'ambra | --su-ambra | var(--inchiostro) |
+| avvio | --avvio | #d8b47f |
+| parola sull'avvio | --su-avvio | var(--carta) |
 | grana della carta | --retino | #3f3732 |
 
 ## primavera
@@ -181,6 +191,8 @@ sempre e non si vedono.
 | spento | --spento | #a19594 |
 | filo tenue | --filo-2 | #aea1a1 |
 | cifre sull'ambra | --su-ambra | var(--carta) |
+| avvio | --avvio | #cfa553 |
+| parola sull'avvio | --su-avvio | var(--inchiostro) |
 | grana della carta | --retino | #d7c6c8 |
 
 ## mietitura
@@ -206,6 +218,8 @@ sempre e non si vedono.
 | spento | --spento | #9d988a |
 | filo tenue | --filo-2 | #aaa495 |
 | cifre sull'ambra | --su-ambra | var(--carta) |
+| avvio | --avvio | #cb9d52 |
+| parola sull'avvio | --su-avvio | var(--inchiostro) |
 | grana della carta | --retino | #d4c9b8 |
 
 ## estate
@@ -231,6 +245,8 @@ sempre e non si vedono.
 | spento | --spento | #99978d |
 | filo tenue | --filo-2 | #a6a399 |
 | cifre sull'ambra | --su-ambra | var(--carta) |
+| avvio | --avvio | #d09c57 |
+| parola sull'avvio | --su-avvio | var(--inchiostro) |
 | grana della carta | --retino | #ccc8bc |
 
 ## autunno
@@ -256,6 +272,8 @@ sempre e non si vedono.
 | spento | --spento | #7c7066 |
 | filo tenue | --filo-2 | #756960 |
 | cifre sull'ambra | --su-ambra | var(--inchiostro) |
+| avvio | --avvio | #c98d45 |
+| parola sull'avvio | --su-avvio | var(--carta) |
 | grana della carta | --retino | #3e3734 |
 
 ## novembre
@@ -281,6 +299,8 @@ sempre e non si vedono.
 | spento | --spento | #7c736e |
 | filo tenue | --filo-2 | #756c68 |
 | cifre sull'ambra | --su-ambra | var(--inchiostro) |
+| avvio | --avvio | #c59a5e |
+| parola sull'avvio | --su-avvio | var(--carta) |
 | grana della carta | --retino | #3b3834 |
 
 ## inverno - default
@@ -306,4 +326,6 @@ sempre e non si vedono.
 | spento | --spento | #6f7771 |
 | filo tenue | --filo-2 | #686f6a |
 | cifre sull'ambra | --su-ambra | var(--inchiostro) |
+| avvio | --avvio | #c9a567 |
+| parola sull'avvio | --su-avvio | var(--carta) |
 | grana della carta | --retino | #323837 |

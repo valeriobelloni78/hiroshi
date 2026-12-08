@@ -103,6 +103,8 @@
      scorrimento, il rettangolo del fuoco. Senza, in tema scuro si aprirebbe un
      menù bianco in mezzo a una tavola nera. */
   color-scheme:light;
+  --avvio:#c99a4e;   /* da colori.md */
+  --su-avvio:var(--inchiostro);   /* da colori.md */
 }
 
 /* ------------------------------------------------------------ chiaro e scuro
@@ -168,6 +170,8 @@
   --vetro:#2d2e28;
   --spento:#373733;
   --retino:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='7' height='7'%3E%3Ccircle cx='3.5' cy='3.5' r='1.05' fill='%23393936'/%3E%3C/svg%3E");
+  --avvio:#c99a4e;   /* da colori.md */
+  --su-avvio:var(--carta);   /* da colori.md */
 }
 
 /* ---------------------------------------------------------------- crepuscolo
@@ -206,6 +210,8 @@
   --piano-banco:#263a3c;
   --piano-deriva:#632330;
   --retino:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='7' height='7'%3E%3Ccircle cx='3.5' cy='3.5' r='1.05' fill='%233f3732'/%3E%3C/svg%3E");
+  --avvio:#d8b47f;   /* da colori.md */
+  --su-avvio:var(--carta);   /* da colori.md */
 }
 
 /* ------------------------------------------------------------------ meriggio
@@ -260,6 +266,8 @@
   --su-piano-spento:#7c97a2;   /* da colori.md */
   --su-piano-filo-2:#718f9a;   /* da colori.md */
   --su-piano-ambra:#ea9cb0;   /* da colori.md */
+  --avvio:#cfa05c;   /* da colori.md */
+  --su-avvio:var(--inchiostro);   /* da colori.md */
 }
 
 /* ---------------------------------------------------------------------- alba
@@ -288,6 +296,8 @@
   --piano-deriva:var(--piano-tessuti);
   --piano-influenze:var(--piano-gocce);
   --retino:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='7' height='7'%3E%3Ccircle cx='3.5' cy='3.5' r='1.05' fill='%23c4cac3'/%3E%3C/svg%3E");
+  --avvio:#c89a55;   /* da colori.md */
+  --su-avvio:var(--inchiostro);   /* da colori.md */
 }
 
 /* ----------------------------------------------------------------- primavera
@@ -315,6 +325,8 @@
   --piano-deriva:var(--piano-tessuti);
   --piano-influenze:var(--piano-gocce);
   --retino:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='7' height='7'%3E%3Ccircle cx='3.5' cy='3.5' r='1.05' fill='%23d7c6c8'/%3E%3C/svg%3E");
+  --avvio:#cfa553;   /* da colori.md */
+  --su-avvio:var(--inchiostro);   /* da colori.md */
 }
 
 /* ------------------------------------------------------------------- autunno
@@ -344,6 +356,8 @@
   --piano-deriva:var(--piano-tessuti);
   --piano-influenze:var(--piano-gocce);
   --retino:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='7' height='7'%3E%3Ccircle cx='3.5' cy='3.5' r='1.05' fill='%233e3734'/%3E%3C/svg%3E");
+  --avvio:#c98d45;   /* da colori.md */
+  --su-avvio:var(--carta);   /* da colori.md */
 }
 
 /* ------------------------------------------------------------------- inverno
@@ -371,6 +385,8 @@
   --piano-deriva:var(--piano-tessuti);
   --piano-influenze:var(--piano-gocce);
   --retino:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='7' height='7'%3E%3Ccircle cx='3.5' cy='3.5' r='1.05' fill='%23323837'/%3E%3C/svg%3E");
+  --avvio:#c9a567;   /* da colori.md */
+  --su-avvio:var(--carta);   /* da colori.md */
 }
 
 /* ----------------------------------------------------------------- mietitura
@@ -399,6 +415,8 @@
   --piano-deriva:var(--piano-tessuti);
   --piano-influenze:var(--piano-gocce);
   --retino:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='7' height='7'%3E%3Ccircle cx='3.5' cy='3.5' r='1.05' fill='%23d4c9b8'/%3E%3C/svg%3E");
+  --avvio:#cb9d52;   /* da colori.md */
+  --su-avvio:var(--inchiostro);   /* da colori.md */
 }
 
 /* -------------------------------------------------------------------- estate
@@ -427,6 +445,8 @@
   --piano-deriva:var(--piano-tessuti);
   --piano-influenze:var(--piano-gocce);
   --retino:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='7' height='7'%3E%3Ccircle cx='3.5' cy='3.5' r='1.05' fill='%23ccc8bc'/%3E%3C/svg%3E");
+  --avvio:#d09c57;   /* da colori.md */
+  --su-avvio:var(--inchiostro);   /* da colori.md */
 }
 
 /* ------------------------------------------------------------------ novembre
@@ -456,6 +476,8 @@
   --piano-deriva:var(--piano-tessuti);
   --piano-influenze:var(--piano-gocce);
   --retino:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='7' height='7'%3E%3Ccircle cx='3.5' cy='3.5' r='1.05' fill='%233b3834'/%3E%3C/svg%3E");
+  --avvio:#c59a5e;   /* da colori.md */
+  --su-avvio:var(--carta);   /* da colori.md */
 }
 
 /* La grana della carta: rumore frattale generato dal browser, non un'immagine
@@ -1320,6 +1342,50 @@ input[type=range].verticale::-moz-range-thumb{width:9px;height:7px}
               text-transform:none;margin-left:8px}
 .chip:hover{color:var(--ambra)}
 .chip:hover .spia{border-color:var(--ambra)}
+
+/* ------------------------------------------------------------- l'avvio
+   IL TASTO CHE FA PARTIRE IL SUONO È UNA TARGHETTA, non una spunta. Gli altri
+   due pulsanti d'azione — Registra, Microfono — stanno dentro uno strumento che
+   si sta già usando e si leggono con calma; questo è il primo che si cerca, su
+   un foglio che non si è ancora letto, e un triangolo si capisce prima di
+   qualunque parola in qualunque lingua. La figura è quella che il progetto ha
+   già per i valori vivi: fondo pieno, scritta chiara, due angoli tagliati come
+   i piani, e uno pseudo-elemento che SPORGE invece di un padding, così il
+   pulsante resta grande quanto la sua parola e la testata non si sposta.
+
+   IL FONDO NON È L'AMBRA, ED È L'UNICA TINTA PIENA CHE CAMBIA COL TEMA.
+   L'accento dice «adesso» e «il valore», e un tasto che sta lì fermo dal
+   caricamento non è nessuna delle due cose; per di più nella testata l'ambra ha
+   già le due «d» del marchio e il punto che pulsa, e due arancioni a dieci
+   centimetri si leggerebbero come la stessa cosa. `--avvio` è un ocra preso
+   dalla famiglia di ogni tema — in crepuscolo è l'ocra della sua palette,
+   `#d8b47f` — e sopra ci sta `--su-avvio`, che è il tono più scuro del tema.
+   Misurato: la parola sta fra 5,8 e 8,8 di contrasto sul suo ocra, e l'ocra fra
+   1,97 e 2,20 sulla carta nei temi chiari, fra 6,0 e 8,8 in quelli scuri — cioè
+   si stacca dal foglio senza farsi più forte di quello che il foglio dice.
+
+   PREMUTO NON SI RIEMPIE D'INCHIOSTRO come gli altri: cambiano il segno e la
+   parola, che è il modo in cui un tasto di trasporto dice da sempre quello che
+   fa. Lo stato resta scritto in `aria-pressed` per chi ascolta la pagina invece
+   di guardarla. */
+.chip.avvio{color:var(--su-avvio);position:relative;z-index:0}
+.chip.avvio::before,.chip.avvio[aria-pressed=true]::before{content:"";position:absolute;z-index:-1;
+  inset:-5px calc(.16em - 7px) -5px -7px;background:var(--avvio);
+  clip-path:polygon(4px 0,100% 0,100% calc(100% - 4px),calc(100% - 4px) 100%,0 100%,0 4px)}
+/* L'hover non porta l'ambra qui dentro: un arancio sopra un ocra non si legge,
+   e il tasto è già il segno più in vista della testata. */
+.chip.avvio:hover{color:var(--su-avvio)}
+/* IL SEGNO STA IN UN VANO DI OTTO PER OTTO in tutti e due gli stati, o la parola
+   accanto si sposterebbe al clic. Il triangolo è un ritaglio, la pausa due
+   barrette da due con due di vuoto in mezzo, centrate nel vano: la stessa
+   quantità d'inchiostro del triangolo — trentadue pixel quadrati l'uno e
+   l'altro — perché due barre piene larghe tre pesavano la metà in più e il
+   tasto cambiava peso premendolo. Tutte le misure sono intere. */
+.chip.avvio .segno{width:8px;height:8px;flex:none;background:var(--su-avvio);
+                   clip-path:polygon(0 0,100% 50%,0 100%)}
+.chip.avvio[aria-pressed=true] .segno{clip-path:none;background:
+  linear-gradient(90deg,transparent 0 1px,var(--su-avvio) 1px 3px,transparent 3px 5px,
+                         var(--su-avvio) 5px 7px,transparent 7px 8px)}
 
 /* ================================================================== la guida
    Un documento, non uno strumento: nessun canvas sotto, nessuna colonna. Una

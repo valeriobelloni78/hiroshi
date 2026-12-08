@@ -30,8 +30,14 @@
       </div>
 
       <div class="governo">
-        <button class="chip" id="ascolto" aria-pressed="false">
-          <span class="spia"></span><span id="etichettaAscolto" data-i18n="governo.ascolta">Ascolta</span>
+        <!-- L'AVVIO È L'UNICO PULSANTE CON UN SEGNO AL POSTO DELLA SPIA: il
+             triangolo e le due barrette si leggono prima di qualunque parola, e
+             questa è la sola azione che si cerca senza aver letto niente. Il
+             segno lo disegna il CSS e non il carattere, perché un ▶ cambia
+             forma e centratura da un carattere all'altro; è decorativo, e
+             quello che l'azione fa lo dice la parola accanto. -->
+        <button class="chip avvio" id="ascolto" aria-pressed="false">
+          <span class="segno" aria-hidden="true"></span><span id="etichettaAscolto" data-i18n="governo.ascolta">Ascolta</span>
         </button>
         <span class="divisore"></span>
         <a class="chip" href="guida.html" data-i18n="g.guida">Guida</a>

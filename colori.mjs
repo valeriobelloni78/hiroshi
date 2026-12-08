@@ -45,6 +45,7 @@ const NOMI = {
   "--inchiostro-2": "inchiostro tenue", "--grigio": "etichette", "--muto": "muto",
   "--filo": "filo", "--filo-2": "filo tenue", "--spento": "spento",
   "--ambra": "ambra · accento", "--su-ambra": "cifre sull'ambra",
+  "--avvio": "avvio", "--su-avvio": "parola sull'avvio",
   "--retino": "grana della carta",
   "--piano-gocce": "gocce", "--piano-tessuti": "tessuti", "--piano-effetti": "effetti",
   "--piano-banco": "banco", "--piano-deriva": "deriva", "--piano-influenze": "influenze",

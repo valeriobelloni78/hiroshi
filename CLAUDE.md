@@ -1335,13 +1335,43 @@ firma, che resta quella degli altri progetti, e non sta nello strumento, che com
 Rada 2 porta solo la firma.
 
 **LA SCELTA SI RIEMPIE D'INCHIOSTRO, e la parola diventa carta**: la lingua
-scelta, i pulsanti premuti — Ascolta, Registra, Microfono — i tasti delle linee,
+scelta, i pulsanti premuti — Registra, Microfono — i tasti delle linee,
 e dentro una tendina aperta la voce scelta. Viene dal mockup «Hiroshi · console». Il riempimento è uno
 pseudo-elemento che SPORGE dal pulsante invece di un padding, così il pulsante
 resta grande quanto la sua parola e niente intorno si sposta; gli angoli sono
 smussati come i piani. L'ambra non entra: nel mockup il pieno in ambra stava
 sui VALORI — il nome del mood, il tempo di registrazione — e qui i valori sono
 già in ambra; farne anche il segno di una scelta sarebbe una quinta famiglia.
+
+**L'AVVIO FA ECCEZIONE, ED È L'UNICA.** Il tasto che fa partire il suono non è
+una spunta e non si riempie d'inchiostro quando lo si preme: è una targhetta a
+fondo pieno, con due angoli tagliati come i piani, e porta un SEGNO al posto
+della spia — il triangolo del play, le due barrette della pausa. Gli altri due
+pulsanti d'azione stanno dentro uno strumento che si sta già usando; questo è il
+primo che si cerca, su un foglio che non si è ancora letto, e un triangolo si
+capisce prima di qualunque parola in qualunque lingua. Il segno lo disegna il
+CSS — un `clip-path` e un `linear-gradient` — e non il carattere, perché un ▶
+cambia forma e centratura da un carattere all'altro, come il ⤮ del random
+insegna; è `aria-hidden`, e quello che l'azione fa lo dice la parola accanto,
+che resta «Ascolta» e «Pausa» in tutte e quattro le lingue. Il vano del segno è
+OTTO PER OTTO nei due stati, o premendo si sposterebbe la parola, e i due segni
+portano la stessa quantità d'inchiostro — trentadue pixel quadrati l'uno e
+l'altro — o il tasto cambierebbe peso. PREMUTO NON CAMBIA FONDO: lo dicono il
+segno e la parola, come su qualunque trasporto, e `aria-pressed` lo dice a chi
+la pagina la ascolta.
+
+**`--avvio` È L'UNICA TINTA PIENA CHE CAMBIA COL TEMA, e non è l'ambra.**
+L'accento dice «adesso» e «il valore»; un tasto fermo dal caricamento non è né
+l'una né l'altra cosa, e nella testata l'ambra ha già le due «d» del marchio e
+il punto che pulsa — due arancioni a dieci centimetri si leggerebbero come la
+stessa cosa. È un OCRA preso dalla famiglia di ciascuno degli undici temi — in
+crepuscolo è proprio l'ocra della sua palette, `#d8b47f` — con sopra
+`--su-avvio`, che è il tono più scuro del tema: l'inchiostro nei temi chiari, la
+carta in quelli scuri. Sta in `colori.md` come ogni altra tinta, quindi si
+cambia lì e si lancia `node colori.mjs`. Misurato: la parola fra 5,8 e 8,8 di
+contrasto sul suo ocra, e l'ocra fra 1,97 e 2,20 sulla carta nei temi chiari,
+fra 6,0 e 8,8 in quelli scuri — si stacca dal foglio senza gridare più forte di
+quello che il foglio dice. Chi aggiunge un tema rifaccia i due numeri.
 
 **IL VALORE VIVO STA IN UNA TARGHETTA D'AMBRA A FONDO PIENO**, con le cifre chiare:
 anche questo viene dal mockup «Hiroshi · console». Vivo vuol dire che cambia DA
